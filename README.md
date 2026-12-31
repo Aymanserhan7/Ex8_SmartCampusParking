@@ -5,8 +5,8 @@
 - **Student:** Ayman Serhan (אימן סרחאן)
 - **ID:** 212814354
 - **Submission Type:** Individual
-- **GitHub Repository:** https://github.com/Aymanserhan7/Ex8_SmartCampusParking- **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
-
+- **GitHub Repository:** https://github.com/Aymanserhan7/Ex8_SmartCampusParking
+- **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 ## Build & Verify (No MySQL Needed for Domain Tests)
 1. Open `ex8/pom.xml` in IntelliJ IDEA Ultimate (BellSoft Liberica Full JDK 25) and run **Sync All Maven Projects** (`Ctrl + Shift + O`).
 2. Run `ParkingDomainPatternsTest` directly from IntelliJ (or `mvn test -pl parking-server -am "-Dtest=ParkingDomainPatternsTest" "-Dsurefire.failIfNoSpecifiedTests=false"`) -> **6/6 GREEN** in-memory.
